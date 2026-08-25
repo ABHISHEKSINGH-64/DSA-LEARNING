@@ -166,3 +166,5 @@ for i in range(0, len(arr) -i, +i):
     arr[i - 1] = temp
 
 print(arr)
+
+
